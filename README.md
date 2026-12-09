@@ -241,3 +241,6 @@ MIT License – feel free to use, modify, and build on this project.
 - **Deployment Guide**: [DEPLOYMENT.md](DEPLOYMENT.md)
 - **Backend API**: http://localhost:8000/docs
 - **Frontend**: http://localhost:5173
+
+## Project notes
+- 2026-12-10: clarified setup and usage notes
